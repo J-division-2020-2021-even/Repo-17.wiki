@@ -4,6 +4,7 @@
 ![](https://user-images.githubusercontent.com/83583862/125153449-63fcd480-e171-11eb-9ce2-6e2cdbc918c3.png)
 
 ### A.2. CONVEYOR BELT
+![](https://user-images.githubusercontent.com/83583862/125165411-66cce900-e1b4-11eb-8c94-e4f59a078d76.png)
 
 ### A.3. SLIDING PLANE 
 ![](https://user-images.githubusercontent.com/83583862/125152850-47f73400-e16d-11eb-964f-2abb19801655.png)

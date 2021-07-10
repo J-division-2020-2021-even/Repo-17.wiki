@@ -1,8 +1,12 @@
 # 1. SUBSYSTEM WISE 3D MODELING:
-## A. COIN SORTING SUBSYTEM:  
+## A. COIN SORTING SUBSYSTEM:  
 ### A.1. DC MOTOR 
+![](https://user-images.githubusercontent.com/83583862/125153449-63fcd480-e171-11eb-9ce2-6e2cdbc918c3.png)
+
 ### A.2. CONVEYOR BELT
+
 ### A.3. SLIDING PLANE 
+![](https://user-images.githubusercontent.com/83583862/125152850-47f73400-e16d-11eb-964f-2abb19801655.png)
 
 ### A.4. COINS
 |**COINS**| **1RS**| **2RS**| **10RS**|
@@ -15,7 +19,11 @@
 
 ## B. INDICATION SUBSYTEM:
 ### B.1. LED 
+![](https://user-images.githubusercontent.com/83583862/125153618-b68ac080-e172-11eb-9f47-91c678038bec.png)
+
 ### B.2. BUZZER 
+![](https://user-images.githubusercontent.com/83583862/125153723-5b0d0280-e173-11eb-9fa5-d59da2fb67aa.png)
+
 ## C. COLLECTION AND COUNTING SUBSYTEM:
 ### C.1. COIN CONTAINER
 |**COIN COLLECTION CONTAINER**| **1RS CONTAINER**| **2RS CONTAINER**| **10RS CONTAINER**|
@@ -24,6 +32,8 @@
 |**DIMENSIONS**|Length=,Breadth=,Diameter=10mm |Length=,Breadth=,Diameter=12mm|Length=15mm,Breadth=20mm,Diameter=13.5mm|
 
 ### C.2. LCD SCREEN 
+![](https://user-images.githubusercontent.com/83583862/125153824-0027db00-e174-11eb-88d3-76f14a158500.png)
+
 ## D. CASING:
 
 # 2. SUBYSTEM WISE FLOWCHART 

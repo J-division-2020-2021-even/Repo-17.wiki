@@ -29,7 +29,7 @@
 |**COIN COLLECTION CONTAINER**| **1RS CONTAINER**| **2RS CONTAINER**| **10RS CONTAINER**|
 |-----------------------------|------------------|------------------|-------------------|
 |**3D MODEL**|![](https://user-images.githubusercontent.com/83583862/125152811-ea62e780-e16c-11eb-93e0-dd0346baa09d.png)|![](https://user-images.githubusercontent.com/83583862/125152814-edf66e80-e16c-11eb-8de3-d436d957605f.png)|![](https://user-images.githubusercontent.com/83583862/125152815-f0f15f00-e16c-11eb-9dc5-f8dfff16aa20.png)|
-|**DIMENSIONS**|Length=,Breadth=,Diameter=10mm |Length=,Breadth=,Diameter=12mm|Length=15mm,Breadth=20mm,Diameter=13.5mm|
+|**DIMENSIONS**|Length=15mm,Breadth=20mm,Diameter=10mm |Length=,Breadth=,Diameter=12mm|Length=15mm,Breadth=20mm,Diameter=13.5mm|
 
 ### C.2. LCD SCREEN 
 ![](https://user-images.githubusercontent.com/83583862/125153824-0027db00-e174-11eb-88d3-76f14a158500.png)
